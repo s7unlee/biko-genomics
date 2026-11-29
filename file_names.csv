@@ -1,0 +1,21 @@
+﻿r_name,find_name,folder,keep_rows,place,description,source
+BIKO_gen_PERSON.csv,BIKO_gen_PERSON.csv,,,pc,일반: 인적사항,1. 일반/PERSON.csv
+BIKO_gen_OBSERVATION.csv,BIKO_gen_OBSERVATION.csv,,유방암_(,pc,일반: 문진,1. 일반/OBSERVATION.csv
+BIKO_gen_OBSERVATION_PERIOD.csv,BIKO_gen_OBSERVATION_PERIOD.csv,,,pc,일반: 관찰 기간,1. 일반/OBSERVATION_PERIOD.csv
+BIKO_gen_09A_gVCF.csv,BIKO_gen_09A_gVCF.csv,,,pc,일반: 생식세포,1. 일반/genomics/09A_gVCF_Wide.csv
+BIKO_bc_PERSON.csv,BIKO_bc_PERSON.csv,,,pc,환자: 인적사항,2. 중증_유방암/PERSON.csv
+BIKO_bc_CONDITION.csv,BIKO_bc_CONDITION.csv,,,pc,환자: 진단,2. 중증_유방암/CONDITION_OCCURRENCE.csv
+BIKO_bc_09A_gVCF.csv,BIKO_bc_09A_gVCF.csv,,,pc,환자: 생식세포,2. 중증_유방암/genomics/09A_gVCF_Wide.csv
+BIKO_bc_09E_Mutect2.csv,BIKO_bc_09E_Mutect2.csv,,,pc,환자: 체세포,2. 중증_유방암/genomics/09E_Mutect2_Wide.csv
+BIKO_bc_09G_CNVkit.csv,BIKO_bc_09G_CNVkit.csv,,,pc,환자: 복제수,2. 중증_유방암/genomics/09G_CNVkit_Wide.csv
+BIKO_ref_prs_weights.csv,BIKO_ref_prs_weights.csv,,,site,PRS 가중치(문헌 OR),
+BIKO_ref_tcga2012.csv,BIKO_ref_tcga2012.csv,,,site,TCGA 2012 빈도,
+BIKO_ref_clinvar.csv,BIKO_ref_clinvar.csv,,,site,ClinVar 대조표,
+BIKO_ref_clinvar_genes.csv,BIKO_ref_clinvar_genes.csv,,,site,ClinVar 유전자별 건수,
+BIKO_bc_OBSERVATION.csv,BIKO_bc_OBSERVATION.csv,,[2]가족력_기타,pc,환자: 암 가족력,2. 중증_유방암/OBSERVATION.csv
+BIKO_ref_gnomad.csv,BIKO_ref_gnomad.csv,,,site,gnomAD v4 빈도,
+BIKO_bc_09B_MantaGL.csv,BIKO_bc_09B_MantaGL.csv,,,pc,환자: 생식세포 SV,2. 중증_유방암/genomics/09B_MantaGL_Wide.csv
+BIKO_bc_09C_Canvas.csv,BIKO_bc_09C_Canvas.csv,,,pc,환자: 생식세포 CNV,2. 중증_유방암/genomics/09C_Canvas_Wide.csv
+BIKO_bc_09D1_StrelkaSNV.csv,BIKO_bc_09D1_StrelkaSNV.csv,,,pc,환자: 체세포 SNV,2. 중증_유방암/genomics/09D1_StrelkaSNV_Wide.csv
+BIKO_bc_09D2_StrelkaIndel.csv,BIKO_bc_09D2_StrelkaIndel.csv,,,pc,환자: 체세포 INDEL,2. 중증_유방암/genomics/09D2_StrelkaIndel_Wide.csv
+BIKO_bc_09F_MantaSom.csv,BIKO_bc_09F_MantaSom.csv,,,pc,환자: 체세포 SV,2. 중증_유방암/genomics/09F_MantaSom_Wide.csv
