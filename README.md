@@ -1,8 +1,10 @@
-![BIKO Session II 유전체 데이터 분석 실습](assets/banner.png)
+![시나리오 기반 BIKO 유전체 데이터 분석(실습)](assets/banner.png)
 
-# BIKO Session II · 유전체 데이터 분석 실습
+# 시나리오 기반 BIKO 유전체 데이터 분석(실습)
 
-국가통합바이오빅데이터 교육용 합성데이터를 이용한 유전체 데이터 분석 실습 자료입니다.
+시나리오 기반 국가통합바이오빅데이터 활용 초급 교육 · Session II 시나리오 기반 유전체 데이터 활용 이론 및 실습
+
+국가통합바이오빅데이터 교육용 합성데이터를 이용한 실습 자료입니다.
 OMOP CDM 형식의 임상 데이터와 생식세포·체세포 변이 자료를 `person_id`로 결합하고, 브라우저에서 실행되는 R(webR)로 두 가지 분석 시나리오를 수행합니다.
 
 **실습 주소: [https://s7unlee.github.io/biko-genomics/](https://s7unlee.github.io/biko-genomics/)** (접속 코드 필요, 별도 안내)
